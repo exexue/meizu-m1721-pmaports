@@ -25,7 +25,7 @@ LED, both cameras (still capture; live preview is usable-with-work).
 # 1. a pmaports checkout
 git clone https://gitlab.postmarketos.org/postmarketOS/pmaports.git
 # 2. overlay this port's aports onto it
-git clone https://github.com/nomorecoolnicknames/meizu-m1721-pmaports.git
+git clone https://github.com/ReMeizu/meizu-m1721-pmaports.git
 cp -r meizu-m1721-pmaports/device meizu-m1721-pmaports/temp pmaports/
 # 3. point pmbootstrap at it and build
 pmbootstrap config aports "$PWD/pmaports"
